@@ -1,1 +1,9 @@
-This project is based on the popular fast food chain McDonald’s. In their eatery they have big screen with menu . People can make order and pay for it very easy , without connecting with waiters or talking with staff. Also they can pay with cards , so it is very comfortably and doesn’t take too much time. This project is web oriented with spring boot . Also added web security , which registrate and save person's records into mysql. The last step of sending order to server is not thought out. For now , it just save order in txt file.
+This project is based on the popular fast-food chain McDonald’s. In their eatery, they have big screen with menu . People can make an order and pay for it very easily, without connecting with waiters or talking with staff. Also, they can pay with cards, so it is very comfortable and doesn’t take too much time. This project is web-oriented with spring boot. Also added web security, which registrate and save person's records into MySQL. The last step of sending the order to the server is not thought out. For now, it just saves orders in the txt file.
+![log in page](https://i.imgur.com/GPvLk8l.png)
+![registration page](https://i.imgur.com/8hlKQoz.png)
+![main page](https://i.imgur.com/uc6EZvN.jpg)
+![menu page](https://i.imgur.com/aSNozlx.jpg)
+![order page](https://i.imgur.com/E3kGfjt.jpg)
+
+All records are saved in the MySQL table and the password is saved in encrypted form.
+![sql](https://i.imgur.com/0IyZfYv.png)
